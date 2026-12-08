@@ -34,6 +34,13 @@ sysinfo.txt
 # Trainer data: profiles, sessions, recordings, calibration and camera pictures stay on the computer
 /Quest3/05_Data/*
 !/Quest3/05_Data/Settings/
+!/Quest3/05_Data/Objects/
+/Quest3/05_Data/Objects/*
+!/Quest3/05_Data/Objects/objects.json
+!/Quest3/05_Data/Objects/Markers/
+/Quest3/05_Data/Objects/Markers/*
+!/Quest3/05_Data/Objects/Markers/sets.json
+!/Quest3/05_Data/Objects/Replay/
 /Quest3/active_set.json
 /Quest3/quest_data_seeded.json
 

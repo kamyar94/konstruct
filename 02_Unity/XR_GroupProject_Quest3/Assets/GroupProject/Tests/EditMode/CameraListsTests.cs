@@ -155,7 +155,7 @@ namespace XRE.GroupProject.Tests
         public void NoFixedCountOfCamerasIsLeft()
         {
             string runtime = System.IO.Path.Combine(Application.dataPath, "GroupProject", "Runtime");
-            var files = new[] { "Menu/MainMenu.Cameras.cs", "Menu/MainMenu.QuestV2.cs", "Menu/MainMenu.BoxPlace.cs", "Menu/MainMenu.Panels.cs",
+            var files = new[] { "Menu/MainMenu.Cameras.cs", "Menu/MainMenu.QuestPages.cs", "Menu/MainMenu.BoxPlace.cs", "Menu/MainMenu.Panels.cs",
                 "TrainerTablet.Tracking.cs", "TrainerTablet.Feeds.cs", "TrainerTablet.Guided.cs", "Calibration/SensorStatus.cs" };
             var banned = new[] { "PerPage", "MaxFeeds", "MaxTiles", "MaxSensorRows", "Mathf.Min(3,", "Take(3)", "< 3; i++) placeFeeds" };
             foreach (var f in files)

@@ -1,0 +1,174 @@
+{
+  "sets": [
+    {
+      "name": "Box markers, codes 100 to 104",
+      "file": "box_markers_letter_1page.pdf",
+      "paper": "letter",
+      "made": "2026-11-24 13:10:00",
+      "markers": [
+        {
+          "id": 100,
+          "face": "top",
+          "size": 0.06,
+          "label": ""
+        },
+        {
+          "id": 101,
+          "face": "front",
+          "size": 0.06,
+          "label": ""
+        },
+        {
+          "id": 102,
+          "face": "back",
+          "size": 0.06,
+          "label": ""
+        },
+        {
+          "id": 103,
+          "face": "left",
+          "size": 0.06,
+          "label": ""
+        },
+        {
+          "id": 104,
+          "face": "right",
+          "size": 0.06,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "name": "Box 1",
+      "file": "box_1_markers.pdf",
+      "paper": "a4",
+      "made": "2026-11-24 14:54:00",
+      "markers": [
+        {
+          "id": 100,
+          "face": "top",
+          "size": 0.12,
+          "label": ""
+        },
+        {
+          "id": 101,
+          "face": "front",
+          "size": 0.14,
+          "label": ""
+        },
+        {
+          "id": 102,
+          "face": "back",
+          "size": 0.14,
+          "label": ""
+        },
+        {
+          "id": 103,
+          "face": "left",
+          "size": 0.12,
+          "label": ""
+        },
+        {
+          "id": 104,
+          "face": "right",
+          "size": 0.12,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "name": "Box",
+      "file": "Box markers.pdf",
+      "paper": "letter",
+      "made": "2026-11-29 17:46:16",
+      "markers": [
+        {
+          "id": 105,
+          "face": "front",
+          "size": 0.12,
+          "label": "front"
+        },
+        {
+          "id": 106,
+          "face": "right",
+          "size": 0.065,
+          "label": "right side"
+        },
+        {
+          "id": 107,
+          "face": "back",
+          "size": 0.12,
+          "label": "back"
+        },
+        {
+          "id": 108,
+          "face": "left",
+          "size": 0.065,
+          "label": "left side"
+        },
+        {
+          "id": 109,
+          "face": "top",
+          "size": 0.135,
+          "label": "top"
+        }
+      ]
+    },
+    {
+      "name": "Large box",
+      "file": "Large box markers.pdf",
+      "paper": "letter",
+      "made": "2026-11-29 20:51:12",
+      "markers": [
+        {
+          "id": 120,
+          "face": "front",
+          "size": 0.1524,
+          "label": "front, 1 of 2"
+        },
+        {
+          "id": 121,
+          "face": "front",
+          "size": 0.1476,
+          "label": "front, 2 of 2"
+        },
+        {
+          "id": 122,
+          "face": "right",
+          "size": 0.1524,
+          "label": "right side"
+        },
+        {
+          "id": 123,
+          "face": "back",
+          "size": 0.1524,
+          "label": "back, 1 of 2"
+        },
+        {
+          "id": 124,
+          "face": "back",
+          "size": 0.1476,
+          "label": "back, 2 of 2"
+        },
+        {
+          "id": 125,
+          "face": "left",
+          "size": 0.1524,
+          "label": "left side"
+        },
+        {
+          "id": 126,
+          "face": "top",
+          "size": 0.1524,
+          "label": "top, 1 of 2"
+        },
+        {
+          "id": 127,
+          "face": "top",
+          "size": 0.1476,
+          "label": "top, 2 of 2"
+        }
+      ]
+    }
+  ]
+}

@@ -152,15 +152,17 @@ konstruct/
 │   └── ProjectSettings/
 ├── Quest3/
 │   ├── 03_Tools/                      the services (git submodules)
-│   └── 05_Data/Settings/              settings read by the trainer and the services
+│   ├── 02_Unity/                      marks the folder the trainer looks for
+│   └── 05_Data/                       settings and sample object data read by the trainer and the services
 ├── docs/images/
 ├── LICENSE.md
 └── README.md
 ```
 
 The trainer finds its data and services relative to the Unity project (`<root>/Quest3/05_Data` and
-`<root>/Quest3/03_Tools`), so keep this layout. Profiles, sessions, recordings, lessons and calibration are written to
-`Quest3/05_Data` at run time and stay out of the repository.
+`<root>/Quest3/03_Tools`), so keep this layout. `Quest3/05_Data` ships the settings (`Settings`) and sample object
+data (`Objects`: the registered boxes, their marker sheets and the replay stand-in's camera placement). Profiles,
+sessions, recordings, lessons and calibration are written there at run time and stay out of the repository.
 
 ## Third-party
 
