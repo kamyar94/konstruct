@@ -1,0 +1,19 @@
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.exr binary
+*.fbx binary
+*.wav binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.webm binary
+
+# Large packages (Git LFS)
+*.tgz filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,48 @@
+# Unity
+/02_Unity/XR_GroupProject_Quest3/[Ll]ibrary/
+/02_Unity/XR_GroupProject_Quest3/[Tt]emp/
+/02_Unity/XR_GroupProject_Quest3/[Ll]ogs/
+/02_Unity/XR_GroupProject_Quest3/[Oo]bj/
+/02_Unity/XR_GroupProject_Quest3/[Uu]ser[Ss]ettings/
+/02_Unity/XR_GroupProject_Quest3/[Bb]uild/
+/02_Unity/XR_GroupProject_Quest3/[Bb]uilds/
+/02_Unity/XR_GroupProject_Quest3/[Mm]emoryCaptures/
+/02_Unity/XR_GroupProject_Quest3/[Rr]ecordings/
+/02_Unity/XR_GroupProject_Quest3/Assets/AssetStoreTools*
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+crashlytics-buildid.txt
+sysinfo.txt
+.vs/
+.vscode/
+.idea/
+
+# Trainer data: profiles, sessions, recordings, calibration and camera pictures stay on the computer
+/Quest3/05_Data/*
+!/Quest3/05_Data/Settings/
+/Quest3/active_set.json
+/Quest3/quest_data_seeded.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Keys and certificates
+*.pem
+*.key
+*.pfx
+known_hosts

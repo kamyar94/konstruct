@@ -1,0 +1,32 @@
+{
+    "name": "XRE.GroupProject.Quest3",
+    "rootNamespace": "XRE.GroupProject.Quest3",
+    "references": [
+        "XRE.GroupProject",
+        "XRE.GroupProject.Quest3Tracking",
+        "Oculus.VR",
+        "meta.xr.mrutilitykit",
+        "Unity.XR.OpenXR",
+        "Unity.XR.Management",
+        "Unity.InputSystem",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Hands",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "UnityEngine.UI",
+        "Unity.XR.MetaOpenXR"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "WindowsStandalone64"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

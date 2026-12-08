@@ -1,0 +1,7 @@
+{
+    "service": "http://127.0.0.1:8480",
+    "python": "D:/Caches/venvs/instanthmr_quest3/Scripts/python.exe",
+    "script": "03_Tools/ObjectMarkers/object_markers.py",
+    "paper": "a4",
+    "polls_per_second": 15.0
+}

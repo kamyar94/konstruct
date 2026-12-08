@@ -1,0 +1,10 @@
+{
+    "autostart": false,
+    "python": "D:/Caches/Python/xre-pose-quest3/Scripts/python.exe",
+    "script": "03_Tools/PoseCams/pose_cams.py",
+    "models": "D:/Caches/Models/rtmlib",
+    "cert_dir": "D:/Caches/PoseCams",
+    "phone_port": 8443,
+    "phone_host": "",
+    "sources": []
+}

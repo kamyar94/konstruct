@@ -1,0 +1,10 @@
+{
+    "calibrate_fallback_views": false,
+    "wand_slope_limit_deg": 4,
+    "laptop_view": "both",
+    "real_move_cm": 9,
+    "spoken_go": true,
+    "hands_only": "auto",
+    "predict_hands": true,
+    "sound_out": ""
+}

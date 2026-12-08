@@ -1,0 +1,22 @@
+{
+    "name": "XRE.GroupProject.Quest3.Editor",
+    "rootNamespace": "XRE.GroupProject.Quest3.EditorTools",
+    "references": [
+        "XRE.GroupProject",
+        "XRE.GroupProject.Editor",
+        "XRE.GroupProject.Quest3",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

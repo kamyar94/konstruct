@@ -1,0 +1,33 @@
+{
+    "name": "XRE.GroupProject.Quest3.Tests.EditMode",
+    "rootNamespace": "XRE.GroupProject.Quest3.Tests",
+    "references": [
+        "XRE.GroupProject",
+        "XRE.GroupProject.Editor",
+        "XRE.GroupProject.Quest3",
+        "XRE.GroupProject.Quest3.Editor",
+        "XRE.GroupProject.Quest3Tracking",
+        "meta.xr.mrutilitykit",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.Hands",
+        "Unity.XR.Interaction.Toolkit",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

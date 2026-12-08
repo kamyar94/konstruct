@@ -1,0 +1,27 @@
+{
+    "name": "XRE.GroupProject.Tests.PlayMode",
+    "rootNamespace": "XRE.GroupProject.Tests",
+    "references": [
+        "XRE.GroupProject",
+        "Unity.XR.Management",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.TextMeshPro",
+        "Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

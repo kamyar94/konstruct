@@ -1,0 +1,103 @@
+{
+  "skeletons": "http://127.0.0.1:8452",
+  "cameras": "http://127.0.0.1:8444",
+  "picture_width": 400,
+  "pictures_per_second": 5,
+  "lease_seconds": 20,
+  "tools_python": "D:/Caches/venvs/instanthmr_quest3/Scripts/python.exe",
+  "board_script": "03_Tools/InstantHMR_Test/board_verticals.py",
+  "headset_placement": [
+    "E:/XRE_InstantHMR_Quest3/data/headset_placement.json",
+    "05_Data/InstantHMR_Test/headset_placement.json"
+  ],
+  "phone_placement": [
+    "E:/XRE_InstantHMR_Quest3/data/phone_placement.json",
+    "05_Data/InstantHMR_Test/phone_placement.json"
+  ],
+  "board_reading": [
+    "E:/XRE_InstantHMR_Quest3/data/verticals_2026-11-08.json",
+    "05_Data/InstantHMR_Test/verticals_2026-11-08.json"
+  ],
+  "parts": [
+    {
+      "key": "bridge",
+      "name": "Kinect bridge",
+      "check": "http://127.0.0.1:18500/",
+      "exe": "03_Tools/KinectLive/bin/KinectBridge.exe",
+      "args": "--port 18500 --kinect",
+      "cwd": "03_Tools/KinectLive/bin",
+      "match": "KinectBridge.exe",
+      "stop_first": ""
+    },
+    {
+      "key": "cameras",
+      "name": "Camera service",
+      "check": "http://127.0.0.1:8444/state",
+      "exe": "D:/Caches/Python/xre-pose-quest3/Scripts/python.exe",
+      "args": "pose_cams.py",
+      "cwd": "03_Tools/PoseCams",
+      "match": "pose_cams.py",
+      "stop_first": ""
+    },
+    {
+      "key": "skeletons",
+      "name": "Skeleton service on PEQCUFA",
+      "check": "http://127.0.0.1:8452/status",
+      "exe": "03_Tools/InstantHMR_Test/Start camera skeletons on PEQCUFA.cmd",
+      "args": "",
+      "cwd": "03_Tools/InstantHMR_Test",
+      "match": "8452:127.0.0.1:8452",
+      "stop_first": "ssh -o BatchMode=yes -o ConnectTimeout=5 %GPU_HOST% E:\\XRE_InstantHMR_Quest3\\app\\peqcufa_stop.cmd"
+    },
+    {
+      "key": "devices",
+      "name": "Headset reader",
+      "check": "http://127.0.0.1:8453/devices",
+      "exe": "D:/Caches/venvs/instanthmr_quest3/Scripts/python.exe",
+      "args": "tracked_devices.py",
+      "cwd": "03_Tools/InstantHMR_Test",
+      "match": "tracked_devices.py",
+      "stop_first": ""
+    },
+    {
+      "key": "objects",
+      "name": "Object marker service",
+      "check": "http://127.0.0.1:8480/status",
+      "exe": "D:/Caches/venvs/instanthmr_quest3/Scripts/python.exe",
+      "args": "object_markers.py",
+      "cwd": "03_Tools/ObjectMarkers",
+      "match": "object_markers.py",
+      "stop_first": ""
+    },
+    {
+      "key": "speech",
+      "name": "Kokoro speech",
+      "check": "http://127.0.0.1:8456/health",
+      "exe": "03_Tools/KokoroTTS/Start Kokoro on PEQCUFA.cmd",
+      "args": "",
+      "cwd": "03_Tools/KokoroTTS",
+      "match": "8456:127.0.0.1:8880",
+      "stop_first": "03_Tools/KokoroTTS/Stop Kokoro on PEQCUFA.cmd"
+    },
+    {
+      "key": "steamvr",
+      "name": "SteamVR",
+      "check": "",
+      "exe": "D:/Program Files (x86)/Steam/steamapps/common/SteamVR/bin/win64/vrstartup.exe",
+      "args": "",
+      "cwd": "D:/Program Files (x86)/Steam/steamapps/common/SteamVR/bin/win64",
+      "match": "steamapps\\common\\SteamVR\\bin",
+      "stop_first": ""
+    },
+    {
+      "key": "kinesync",
+      "name": "Kinesync",
+      "check": "http://127.0.0.1:8470/api/config",
+      "exe": "D:/Caches/venvs/instanthmr_quest3/Scripts/python.exe",
+      "args": "kinesync.py",
+      "cwd": "03_Tools/Kinesync",
+      "match": "kinesync.py",
+      "stop_first": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "live": "fused",
+  "url": "http://127.0.0.1:8452/body",
+  "order": "cameras_vr,cameras,kinect"
+}

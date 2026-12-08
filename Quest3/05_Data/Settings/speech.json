@@ -1,0 +1,9 @@
+{
+  "engine": "kokoro",
+  "url": "http://127.0.0.1:8456",
+  "voice": "af_heart",
+  "speed": 0.85,
+  "wait_ms": 1500,
+  "backup_after_ms": 400,
+  "cache": "D:/Caches/ITE_Quest3/speech"
+}

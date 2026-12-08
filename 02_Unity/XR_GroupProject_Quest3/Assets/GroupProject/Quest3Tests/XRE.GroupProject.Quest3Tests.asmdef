@@ -1,0 +1,19 @@
+{
+    "name": "XRE.GroupProject.Quest3Tests",
+    "rootNamespace": "XRE.GroupProject.Quest3Tests",
+    "references": [
+        "meta.xr.mrutilitykit",
+        "Oculus.VR",
+        "Unity.InputSystem",
+        "Unity.XR.OpenXR"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

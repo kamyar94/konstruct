@@ -1,0 +1,27 @@
+[submodule "Quest3/03_Tools/PoseCams"]
+	path = Quest3/03_Tools/PoseCams
+	url = https://github.com/kamyar94/kamera.git
+[submodule "Quest3/03_Tools/KinectLive"]
+	path = Quest3/03_Tools/KinectLive
+	url = https://github.com/kamyar94/kinekt.git
+[submodule "Quest3/03_Tools/InstantHMR_Test"]
+	path = Quest3/03_Tools/InstantHMR_Test
+	url = https://github.com/kamyar94/korpus.git
+[submodule "Quest3/03_Tools/Kinesync"]
+	path = Quest3/03_Tools/Kinesync
+	url = https://github.com/kamyar94/kinescope.git
+[submodule "Quest3/03_Tools/ObjectMarkers"]
+	path = Quest3/03_Tools/ObjectMarkers
+	url = https://github.com/kamyar94/karton.git
+[submodule "Quest3/03_Tools/HeadsetCamera"]
+	path = Quest3/03_Tools/HeadsetCamera
+	url = https://github.com/kamyar94/kompass.git
+[submodule "Quest3/03_Tools/KokoroTTS"]
+	path = Quest3/03_Tools/KokoroTTS
+	url = https://github.com/kamyar94/kantor.git
+[submodule "Quest3/03_Tools/PortableRig"]
+	path = Quest3/03_Tools/PortableRig
+	url = https://github.com/kamyar94/koffer.git
+[submodule "Quest3/03_Tools/PostProcess"]
+	path = Quest3/03_Tools/PostProcess
+	url = https://github.com/kamyar94/kurate.git
